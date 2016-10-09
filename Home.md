@@ -10,6 +10,9 @@ _BASE URL:_ base
 
 **RESPONSE**: <br/>`{"status" : status_code,"message" : status_message,"user" : {"auth_token" : authentication_token, "name" : user's_name, "email" : email, "reg_no" : user_reg_no, "phone" :user_phone_number ,"block_room" :user_block_room,  "gender" : m/f, "linkedin" : linkedin_url, "github" : github_url, "behance" : behance_url, "isAdmin" : true/false, "skills" : [string-array of skills],"slot_last_used" : *slot_countdown_time,"slot_tries" : times_slot_triggered}, "team" : { "name" : team_name, "members" : [object array of members with format ->{ "name" :member_name, "position" : member_position, "status" : member_status}]}}`
 
+**example**:<br/>
+email : <email>
+password : <password>
 
 ***
 
