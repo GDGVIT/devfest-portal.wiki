@@ -1,0 +1,1 @@
+![](http://www.gdgmumbai.org/cloud/2015/04/developers.png)
