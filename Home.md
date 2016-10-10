@@ -74,6 +74,7 @@ password : <password>
   * _auth_token:_ authentication_token <br/>
   * _number_of_tries:_ times_slot_triggered <br/>
   * _slots:_ slot1,slot2,slot3 (separated by comma) <br/>
+  * _winner:_ isWinner <br/>
 **RESPONSE**: <br/>
     `{"status" : status_code, "message" : status_message, "slot":{"winner" : true/false}]}`
 
