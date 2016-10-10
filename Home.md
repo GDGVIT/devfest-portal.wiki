@@ -18,7 +18,7 @@ password : <password>
 
 ## TIMELINE:
 **URL**: base/timeline <br/>
-**TYPE**: POST <br/>
+**TYPE**: GET <br/>
 **PARAMS**: <br/> 
   * _email:_ user_email <br/>
   * _auth_token:_ authentication_token <br/>
@@ -30,7 +30,7 @@ password : <password>
 
 ## SPEAKERS:
 **URL**: base/speakers <br/>
-**TYPE**: POST <br/>
+**TYPE**: GET <br/>
 **PARAMS**: <br/> 
   * _email:_ user_email <br/>
   * _auth_token:_ authentication_token <br/>
@@ -43,7 +43,7 @@ password : <password>
 
 ## FAQ:
 **URL**: base/faq <br/>
-**TYPE**: POST <br/>
+**TYPE**: GET <br/>
 **PARAMS**: <br/> 
   * _email:_ user_email <br/>
   * _auth_token:_ authentication_token <br/>
