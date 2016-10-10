@@ -80,6 +80,17 @@ password : <password>
 
 ***
 
+## SLOT MACHINE:
+**URL**: base/teamapis <br/>
+**TYPE**: POST <br/>
+**PARAMS**: <br/> 
+  * _email:_ user_email <br/>
+  * _auth_token:_ authentication_token <br/>
+**RESPONSE**: <br/>
+    `{"status" : status_code, "message" : status_message, "apis":[api1,api2]}`
+
+***
+
 ## LOGOUT:
 **URL**: base/logout <br/>
 **TYPE**: POST <br/>
