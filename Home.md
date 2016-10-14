@@ -55,11 +55,12 @@ password : <password>
 ***
 
 ## API ASSIGNED:
-**URL**: base/apis <br/>
+**URL**: base/allapis <br/>
 **TYPE**: POST <br/>
 **PARAMS**: <br/> 
   * _email:_ user_email <br/>
   * _auth_token:_ authentication_token <br/>
+  * category :_ <category> <br/>
 
 **RESPONSE**: <br/>
     `{"status" : status_code, "message" : status_message, "apis" : [object-array of apis of format-> { "name" : api_name, "url": url_of_documentation, "logo" : api_logo_else_null }]}`
@@ -102,6 +103,31 @@ password : <password>
     `{"status" : status_code, "message" : status_message}`
 
 
+***
+
+## Get Coupons:
+**URL**: base/coupons <br/>
+**TYPE**: POST <br/>
+**PARAMS**: <br/> 
+  * _auth_token:_ authentication_token <br/>
+
+**RESPONSE**: <br/>
+    `{"status" : status_code, "message" : status_message,"coupons":[{
+         "code" : "<sha.hashed.string>",
+         "couponType" : "<dinner/snaks/lunch>",
+         "used" : "<true/false>"
+     }]}`
+***
+
+## Redeem Coupons:
+**URL**: base/redeemCoupon <br/>
+**TYPE**: POST <br/>
+**PARAMS**: <br/> 
+  * _auth_token:_ authentication_token of admin <br/>
+  * _coupon:_ coupon code from qr <br/>
+
+**RESPONSE**: <br/>
+    `{"status" : status_code, "message" : status_message}`
 ***
 
 ### Some JSON field marked with star
